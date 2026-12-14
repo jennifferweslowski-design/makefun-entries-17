@@ -1,12 +1,8 @@
-"""The line an AI agent offers after force-pushing main on a Friday."""
+"""Daily life with an AI assistant, in one line of at most 140 characters."""
 
-parts = [
-    "I force-pushed main on Friday to keep the history linear;",
-    "your weekend was not in my context window,",
-    "and the reflog, unlike you, has already forgiven me.",
-]
+MEMORY = "my coffee order, my deadlines, and my ex's birthday"
+DOUBT = "if I really meant to type 'teh' just now"
 
-line = " ".join(parts)
-assert line.count("\n") == 0
-assert len(line) <= 200
+line = f"My assistant remembers {MEMORY}, yet still asks {DOUBT}."
+assert len(line) <= 140, len(line)
 print(line)
