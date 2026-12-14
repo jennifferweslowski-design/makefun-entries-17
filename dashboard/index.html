@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Token Radar v3 — calibrated pre-token board</title>
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header>
+  <div class="brand"><span class="dot"></span><h1>Token Radar <em>v3</em></h1></div>
+  <p class="sub">Pre-token protocols ranked by calibrated implied launch value.
+  Every value is a model claim from the sealed snapshot — bands show the honest spread.</p>
+  <div id="stats" class="stats"></div>
+  <div id="calib" class="calib"></div>
+</header>
+<nav class="controls">
+  <input id="q" type="search" placeholder="Search protocol, category, chain…">
+  <select id="cat"></select>
+  <select id="conf"><option value="">Any confidence</option><option>high</option><option>medium</option><option>low</option></select>
+  <label class="chk"><input type="checkbox" id="watch"> Watchlist only</label>
+  <button id="tabLive">Live-token peers</button>
+</nav>
+<main>
+  <section class="board"><table>
+    <thead><tr>
+      <th data-k="rank">#</th><th data-k="name">Protocol</th><th data-k="category">Category</th>
+      <th data-k="tvl_usd" class="num">TVL</th><th data-k="change_7d" class="num">7d</th>
+      <th data-k="multiple" class="num">Multiple</th>
+      <th data-k="implied_value_usd" class="num">Implied value</th><th>Band</th><th>Conf.</th>
+    </tr></thead>
+    <tbody id="rows"></tbody>
+  </table><p id="count" class="count"></p></section>
+  <aside id="detail" class="detail"><p class="hint">Select a protocol to see its value breakdown and costed farm plan.</p></aside>
+</main>
+<footer>Model: category median mcap/TVL of live-token peers, shrunk toward the global median,
+adjusted for 7-day growth, tokenless age and chain breadth. Farm plans are sized to TVL and capped.
+Snapshot as of <span id="asof"></span>. Not financial advice.</footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
