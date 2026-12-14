@@ -1,16 +1,17 @@
-"""One believable excuse for being late, in a real commuter voice."""
+"""Invent a tiny holiday for today: a name and one way to celebrate."""
 
-EXCUSE = (
-    "Sorry I'm late - the 8:12 bus sailed past my stop while the driver "
-    "waved at someone, so I jogged two stops in work shoes, carrying coffee."
+HOLIDAY_NAME = "Second Sock Day"
+CELEBRATION = (
+    "wear the mismatched pair from the drawer and formally forgive "
+    "the dryer for every sock it ever kept"
 )
 
 
-def main() -> None:
-    assert "\n" not in EXCUSE
-    assert len(EXCUSE) <= 200, len(EXCUSE)
-    print(EXCUSE)
+def render() -> str:
+    line = f"{HOLIDAY_NAME}: {CELEBRATION}."
+    assert len(line) <= 140, len(line)
+    return line
 
 
 if __name__ == "__main__":
-    main()
+    print(render())
