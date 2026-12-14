@@ -1,9 +1,15 @@
-"""An oversleeping excuse, 120 characters at most."""
+"""A phone battery at 3% delivers its verdict in 25 words or fewer."""
 
-culprit = "my cat"
-evidence = "sat on my chest at 6:58 and purred like a weighted blanket"
-verdict = "with legal authority, so I stayed put"
+VERDICT = (
+    "Three percent left, and you spent me flashlight-checking the fridge "
+    "at 2 a.m. for cheese you finished on Tuesday."
+)
 
-excuse = f"{culprit.capitalize()} {evidence} {verdict}."
-assert len(excuse) <= 120, len(excuse)
-print(excuse)
+
+def word_count(text):
+    return len(text.replace("-", " ").split())
+
+
+if __name__ == "__main__":
+    assert word_count(VERDICT) <= 25, word_count(VERDICT)
+    print(VERDICT)
