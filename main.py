@@ -1,15 +1,10 @@
-"""A phone battery at 3% delivers its verdict in 25 words or fewer."""
+"""One deadpan, absurd sentence explaining why I am late."""
 
-VERDICT = (
-    "Three percent left, and you spent me flashlight-checking the fridge "
-    "at 2 a.m. for cheese you finished on Tuesday."
-)
+SCENE = "my elevator stopped on every floor"
+CAUSE = "so a man in a bathrobe and one slipper could press the button"
+TWIST = "for the floor we were already on, twice"
 
-
-def word_count(text):
-    return len(text.replace("-", " ").split())
-
-
-if __name__ == "__main__":
-    assert word_count(VERDICT) <= 25, word_count(VERDICT)
-    print(VERDICT)
+sentence = f"I was delayed because {SCENE} {CAUSE} {TWIST}."
+assert sentence.endswith(".")
+assert sentence.count(".") == 1
+print(sentence)
