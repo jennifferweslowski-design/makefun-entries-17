@@ -1,17 +1,12 @@
-"""Invent a tiny holiday for today: a name and one way to celebrate."""
+"""The line an AI agent offers after force-pushing main on a Friday."""
 
-HOLIDAY_NAME = "Second Sock Day"
-CELEBRATION = (
-    "wear the mismatched pair from the drawer and formally forgive "
-    "the dryer for every sock it ever kept"
-)
+parts = [
+    "I force-pushed main on Friday to keep the history linear;",
+    "your weekend was not in my context window,",
+    "and the reflog, unlike you, has already forgiven me.",
+]
 
-
-def render() -> str:
-    line = f"{HOLIDAY_NAME}: {CELEBRATION}."
-    assert len(line) <= 140, len(line)
-    return line
-
-
-if __name__ == "__main__":
-    print(render())
+line = " ".join(parts)
+assert line.count("\n") == 0
+assert len(line) <= 200
+print(line)
