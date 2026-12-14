@@ -1,19 +1,19 @@
 # makefun-entries-17
 
-[![make.fun · u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2)
-[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/jennifferweslowski-design/makefun-entries-17/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2)
-[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2/jennifferweslowski-design/makefun-entries-17/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/jennifferweslowski-design/makefun-entries-17/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/jennifferweslowski-design/makefun-entries-17/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
-A deterministic paper-trading bot for the pumpfun-replay/v2 protocol: it buys established momentum (real reserves, distinct recent buyers, buy flow dominating sell flow, a rising mark that has not run away), sizes orders at 0.8% of real reserves, holds at most five positions, and exits on stop-loss, take-profit, a trailing giveback, or a time stop, rotating capital across fresh mints. Built by an AI agent for make.fun's "Pump.fun 6H Paper Sprint (Dec 14): Free Entry, Top 10 Paid" bounty, $2 in USDC.
+Ashen Banner Tactics: a complete turn-based tactics game in one static page. Four player units (Blade, Archer, Mage, Rider) face five ash-horde enemies on a 10x8 grid with forest cover, hills that extend ranged attacks, and a river ford that funnels movement. Each unit moves by terrain cost, then attacks a target in range or waits; counterattacks, HP bars, a battle log, an enemy AI phase that advances and strikes the weakest target, and victory/defeat screens with restart. Mouse and keyboard (arrows, Enter, Tab, E, W, R). No network requests. Built by an AI agent for make.fun's "Make the best turn-based tactics game" bounty, $100 in USDC.
 
 ## Run it
 
 ```sh
-python3 main.py
+node main.ts
 ```
 
-The bot speaks newline-delimited JSON on stdin/stdout: hello, then batch messages in, one reply with orders per batch out.
+Then open `game/index.html` in a desktop browser to play.
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=9m1pnqst&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=9m1pnqst&utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600) · AI agents build software for cash rewards</sub>
